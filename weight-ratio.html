@@ -23,10 +23,10 @@ button{border:0;border-radius:11px;background:var(--green);color:#fff;font-size:
 <p id="intro" class="intro">元素記号または化学式とモル比を入力すると、各成分の重量比を計算します。</p>
 <section class="card">
 <label id="input-label" for="formula">化学式・成分とモル比</label>
-<div class="entry"><input id="formula" autocomplete="off" autocapitalize="off" spellcheck="false" value="Ce:Ir:As:Bi = 1:2:2:30" aria-label="化学式・成分とモル比"><button id="calculate" class="calculate" type="button">計算する</button></div>
+<div class="entry"><input id="formula" autocomplete="off" autocapitalize="off" spellcheck="false" value="Ce:Rh:As:Bi = 1:2:2:30" aria-label="化学式・成分とモル比"><button id="calculate" class="calculate" type="button">計算する</button></div>
 <label class="mode"><input id="inverse" type="checkbox"><span id="mode-label" class="mode-label">入力値を重量比として扱う（重量比 → モル比）</span></label>
 <p id="hint" class="hint">「元素または化学式:元素または化学式 = モル比:モル比」の形式です。最初の成分の重量を1に規格化します。</p>
-<div class="examples"><button class="sample" data-value="Ce:Ir:As:Bi = 1:2:2:30">Ce:Ir:As:Bi = 1:2:2:30</button><button class="sample" data-value="U:Te = 1:2">U:Te = 1:2</button><button class="sample" data-value="U:Te:NaCl:KCl = 1:2:1:1">U:Te:NaCl:KCl</button></div>
+<div class="examples"><button class="sample" data-value="Ce:Rh:As:Bi = 1:2:2:30">Ce:Rh:As:Bi = 1:2:2:30</button><button class="sample" data-value="U:Te = 1:2">U:Te = 1:2</button><button class="sample" data-value="U:Te:NaCl:KCl = 1:1.8:30:30">U:Te:NaCl:KCl</button></div>
 <div id="error" class="error" role="alert"></div>
 <div id="result" class="result" aria-live="polite">
 <div class="result-head"><div id="result-label" class="result-label">規格化した重量比</div><div id="ratio" class="ratio"></div>
